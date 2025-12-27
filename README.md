@@ -1,2 +1,9 @@
 # Kick-full-api
-KICK ACCOUNT CREATOR | FOLLOW API | VIEW | FULL REQUESTS 
+
+- Full requests
+- Proxy support
+- account creator
+- follow | view
+
+# TELEGRAM
+https://t.me/johnreal01
